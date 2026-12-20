@@ -8,5 +8,4 @@ PrimeExpert (VCL) is one of [Richèl Bilderbeek's tools](https://richelbilderbee
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/PrimeExpertVcl)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
