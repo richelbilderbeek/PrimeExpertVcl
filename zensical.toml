@@ -2,7 +2,7 @@
 site_name = "PrimeExpert (VCL)"
 site_url = "https://richelbilderbeek.github.io/PrimeExpertVcl/"
 repo_url = "https://github.com/richelbilderbeek/PrimeExpertVcl"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
